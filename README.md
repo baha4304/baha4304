@@ -61,11 +61,3 @@
 - D.I.E.T 산업시스템공학과 동아리 활동
 - con.point 기술경영·컨설팅 학술동아리
 
----
-
-## 🌱 Currently Learning
-
-- Machine Learning & Deep Learning
-- Demand Forecasting
-- Inventory Management
-- Supply Chain Optimization
