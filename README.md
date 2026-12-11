@@ -1,4 +1,4 @@
-# Hi, I'm 최원형 👋
+# 안녕하세요, 최원형입니다.
 
 **Industrial & Systems Engineering | Data Science**
 
